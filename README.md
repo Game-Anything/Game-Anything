@@ -207,7 +207,7 @@ Run `ga verify my-game --details` for the individual results, including the sepa
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [Game-Anything-Windows-x64.exe](../../releases) | Run installer → launch Game-Anything |
+| **Windows x64** | [Game-Anything-Windows-x64.7z](../../releases) | Run installer → launch Game-Anything |
 | **Linux x64** | [Game-Anything-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 | **macOS Apple Silicon** | [Game-Anything-macOS-arm64.dmg](../../releases) | Open DMG → drag to Applications |
 
